@@ -7,7 +7,6 @@
 
 一款基于 Qt Widgets 的 Windows 鼠标连点、录制与界面标注工具。
 
-![程序界面](release-screen.png)
 
 ## 功能
 
